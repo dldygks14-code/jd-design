@@ -1,0 +1,70 @@
+# robots.txt for JD전문디자인 (https://dldygks14-code.github.io/jd-design/)
+
+User-agent: *
+Allow: /
+Disallow:
+
+# ---- 검색 엔진 ----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# ---- AI 검색 / 학습 크롤러 ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# ---- 사이트맵 ----
+Sitemap: https://dldygks14-code.github.io/jd-design/sitemap.xml
+
+# ---- AI용 요약 문서 ----
+# LLMs.txt: https://dldygks14-code.github.io/jd-design/llms.txt
