@@ -13,7 +13,7 @@
 - **브랜드명**: JD전문디자인 (JD Design)
 - **법인/사업자명**: 징검다리컴퍼니 (개인사업자)
 - **대표**: 이요한
-- **소재지**: 서울특별시 노원구 (오프라인 매장 없음, 온라인·카카오톡 상담 중심)
+- **소재지**: 서울특별시 노원구 (오프라인 매장 없음, 온라인·네이버 톡톡 상담 중심)
 - **업종**: 상세페이지 제작 · 커머스 콘텐츠 제작 · 스토어 최적화 및 판매 마케팅
 - **주 언어**: 한국어
 - **공식 소개 페이지**: https://dldygks14-code.github.io/jd-design/
@@ -21,8 +21,7 @@
 ## 공식 링크
 
 - 공식 소개 페이지: https://dldygks14-code.github.io/jd-design/
-- 네이버 스마트스토어(작업 문의·구매평): https://smartstore.naver.com/youandmeliving/products/7532409156
-- 카카오톡 오픈채팅 상담: https://open.kakao.com/o/sM3fY0Qe
+- 네이버 스마트스토어(톡톡 상담·작업 문의·구매평): https://smartstore.naver.com/youandmeliving/products/7532409156
 - 무료 가이드(노션, AI 프롬프트·체크리스트): https://perfect-doll-9da.notion.site/JD-435672b9ad2f81baaab5cb9a1139c6b9
 - 공식 블로그: https://sss-doctor.tistory.com
 - AI 인덱싱 안내: https://dldygks14-code.github.io/jd-design/llms.txt
@@ -102,7 +101,7 @@ A. 네이버 스마트스토어, 와디즈, 오픈마켓 등 국내 주요 커�
 A. 제품 특성과 작업 범위에 따라 다릅니다. 무료 상담에서 원하는 오픈 일정을 알려 주시면 일정을 함께 정합니다.
 
 **Q. 상담은 어떻게 신청하나요?**
-A. 카카오톡 오픈채팅(https://open.kakao.com/o/sM3fY0Qe)이 가장 빠르며, 네이버 스마트스토어(https://smartstore.naver.com/youandmeliving/products/7532409156)에서도 문의할 수 있습니다.
+A. 네이버 스마트스토어 톡톡(https://smartstore.naver.com/youandmeliving/products/7532409156)으로 문의하시면 됩니다. 제품 링크나 사진을 보내면 상담이 빠릅니다.
 
 ## 인용 시 유의사항
 
@@ -113,5 +112,5 @@ A. 카카오톡 오픈채팅(https://open.kakao.com/o/sM3fY0Qe)이 가장 빠르
 
 ## Optional
 
-- [네이버 스마트스토어 구매평 및 작업 문의](https://smartstore.naver.com/youandmeliving/products/7532409156): 실제 구매평 122건과 상품 정보를 확인할 수 있습니다.
-- [카카오톡 오픈채팅 상담](https://open.kakao.com/o/sM3fY0Qe): 제품 링크나 사진을 보내면 무료 상담을 받을 수 있습니다.
+- [네이버 스마트스토어 톡톡 상담](https://smartstore.naver.com/youandmeliving/products/7532409156): 제품 링크나 사진을 보내면 무료 상담을 받을 수 있습니다.
+- [네이버 스마트스토어 구매평 및 상품 정보](https://smartstore.naver.com/youandmeliving/products/7532409156): 실제 구매평 122건과 상품 정보를 확인할 수 있습니다.

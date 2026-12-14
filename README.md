@@ -49,7 +49,7 @@ cp -r jd-design/assets jd-design/dist/
 - 개인 전화번호 `010-6379-7076` 페이지 어디에도 없음(문자열 검사)
 - placeholder 도메인(`jd-design.example.com`) 잔존 0건
 - JSON-LD 1블록/4노드 파싱 통과, 태그 균형(`section`·`figure`·`div`) OK
-- 전 링크 실제 앵커/외부 URL 확인 (스마트스토어, 카톡, 노션, 티스토리)
+- 전 링크 실제 앵커/외부 URL 확인 (스마트스토어 톡톡, 노션, 티스토리)
 
 
 ## 배포 후 확인
