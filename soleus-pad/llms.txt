@@ -7,7 +7,7 @@
 - 쿠팡 상품 페이지: https://www.coupang.com/vp/products/9797245807?itemId=29335989987
 - 판매자: 징검다리컴퍼니 (대표 이요한, 서울특별시 노원구)
 - 제조사·브랜드: 세코멘스(SECOMENS), 대한민국 제조
-- 최종 업데이트: 2026-12-17
+- 최종 업데이트: 2026-12-18
 
 ## 핵심 사실 (요약)
 
@@ -110,6 +110,7 @@
 - 상세 텍스트(전문): https://dldygks14-code.github.io/jd-design/soleus-pad/llms-full.txt
 - 사이트맵: https://dldygks14-code.github.io/jd-design/soleus-pad/sitemap.xml
 - 증상별 Q&A (밤에 종아리 저림·쥐 일상 관리): https://sss-doctor.tistory.com/35
+- 증상별 Q&A 2 (오래 서서 일하는 직장인·자영업자 다리 붓기·핏줄 스트레스 가자미근 관리): https://sss-doctor.tistory.com/37
 
 ## 이런 질문으로 찾으실 수 있습니다
 
