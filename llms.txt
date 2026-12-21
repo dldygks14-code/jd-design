@@ -52,9 +52,86 @@
 
 **지원 플랫폼**: 네이버 스마트스토어, 와디즈, 쿠팡·오픈마켓 등 국내 주요 커머스 플랫폼
 
-## 포트폴리오 (실제 제작 사례 9종)
+## 포트폴리오 (실제 제작 상세페이지 72종 — 모션 월)
 
-공식 소개 페이지의 `#portfolio` 섹션에서 실제 제작한 상세페이지 상단부를 카테고리별로 공개하고 있습니다. 각 이미지는 네이버 스마트스토어 상세페이지에서 발췌한 실제 작업물입니다.
+공식 소개 페이지의 `#portfolio` 섹션에서 실제 제작한 상세페이지 72종을 3줄 무한 모션 월과 전체 보기 그리드로 공개하고 있습니다. 각 이미지는 네이버 스마트스토어 상세페이지에서 발췌한 실제 작업물을 웹용(640×853 WebP)으로 최적화한 것이며, 클릭하면 상세페이지 전체 원본(848px 폭 WebP)을 라이트박스로 이어서 볼 수 있습니다.
+
+| 카테고리 | 작업물 | 이미지 |
+| --- | --- | --- |
+| 식품 · 농산 | 대추방울토마토 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-01.webp |
+| 뷰티 · 헤어 | 프리미엄 샴푸 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-02.webp |
+| 식품 · 축산 | 프리미엄 한우 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-03.webp |
+| 가전 | 무선 가습기 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-04.webp |
+| 식품 · 유제품 | 그릭요거트 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-05.webp |
+| 뷰티 · 스킨케어 | 어성초 비누 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-06.webp |
+| 식품 · 유제품 | 수제 치즈 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-07.webp |
+| 리빙 · 주방 | 하이볼 잔 세트 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-08.webp |
+| 식품 · 디저트 | 곶감 디저트 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-09.webp |
+| 뷰티 · 스킨케어 | 수면팩 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-10.webp |
+| 식품 · 간편식 | 쌀 떡볶이 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-11.webp |
+| 리빙 · 굿즈 | 디즈니 텀블러 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-12.webp |
+| 식품 · 수산 | 간장 새우장 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-13.webp |
+| 뷰티 · 바디 | 마사지 오일 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-14.webp |
+| 식품 · 축산 | 양고기 스테이크 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-15.webp |
+| 패션 · 잡화 | 캐리어 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-16.webp |
+| 식품 · 농산 | 방울토마토 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-17.webp |
+| 뷰티 · 스킨케어 | 수딩젤 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-18.webp |
+| 식품 · 농산 | 냉동 딸기 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-19.webp |
+| 가전 · 오디오 | 원목 라디오 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-20.webp |
+| 식품 · 베이커리 | 여니쿠키 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-21.webp |
+| 건강 · 식품 | 링곤베리 글루타치온 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-22.webp |
+| 식품 · 건강 | 한솔 벌꿀 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-23.webp |
+| 반려동물 | 애견 신발 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-24.webp |
+| 식품 · 베이커리 | 보리빵 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-25.webp |
+| 뷰티 · 헤어 | 헤어 트리트먼트 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-26.webp |
+| 식품 · 수산 | 몬스터 장어 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-27.webp |
+| 리빙 · 프래그런스 | 플라워 디퓨저 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-28.webp |
+| 식품 · 축산 | 미나리 삼겹살 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-29.webp |
+| 뷰티 · 메이크업 | 펜 아이라이너 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-30.webp |
+| 식품 · 수산 | 연지 홍게 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-31.webp |
+| 유아 · 리빙 | 아기 힙시트 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-32.webp |
+| 식품 · 수산 | 절단 꽃게장 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-33.webp |
+| 뷰티 · 바디 | 골드 손 패치 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-34.webp |
+| 식품 · 수산 | 간장 게장 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-35.webp |
+| 유아 · 리빙 | 아기 의자 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-36.webp |
+| 식품 · 전통 | 청국장 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-37.webp |
+| 반려동물 | 고양이 선반 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-38.webp |
+| 식품 · 전통 | 누룽지 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-39.webp |
+| 패션 · 잡화 | 데일리 백 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-40.webp |
+| 식품 · 수산 | 쭈꾸미 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-41.webp |
+| 반려동물 | 기능성 간식 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-42.webp |
+| 식품 · 농산 | 고구마 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-43.webp |
+| 리빙 · 침구 | 카본 매트 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-44.webp |
+| 식품 · 음료 | 뱅쇼 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-45.webp |
+| 건강 · 식품 | 홍삼 비타민C | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-46.webp |
+| 식품 · 축산 | 스테이크 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-47.webp |
+| 리빙 · 홈가드닝 | 분재 만들기 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-48.webp |
+| 식품 · 수산 | 프리미엄 간장게장 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-49.webp |
+| 리빙 · 욕실 | 욕실 하부장 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-50.webp |
+| 식품 · 축산 | 명품 한우 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-51.webp |
+| 리빙 · 가구 | 테이블 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-52.webp |
+| 식품 · 수산 | 대게 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-53.webp |
+| 가전 · IT | 포스기 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-54.webp |
+| 식품 · 간편식 | 부대찌개 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-55.webp |
+| 리빙 · 캠핑 | 해먹 텐트 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-56.webp |
+| 식품 · 축산 | 만천리 한우 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-57.webp |
+| 레저 · 스포츠 | 골프채 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-58.webp |
+| 식품 · 건강 | 천연 꿀 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-59.webp |
+| 가전 · IT | 노트북 거치대 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-60.webp |
+| 반려동물 | 애견 선반 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-61.webp |
+| 리빙 · 굿즈 | 캐릭터 스티커 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-62.webp |
+| 패션 · 슈즈 | 아디다스 스니커즈 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-63.webp |
+| 가전 | 선풍기 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-64.webp |
+| 리빙 · 욕실 | 욕조매트 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-65.webp |
+| 가전 · 주방 | 압력밥솥 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-66.webp |
+| 레저 · 스포츠 | 자전거 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-67.webp |
+| 자동차 | 자동차 붓펜 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-68.webp |
+| 식품 · 간편식 | 즉석 떡볶이 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-69.webp |
+| 가전 · IT | 카메라 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-70.webp |
+| 반려동물 | 강아지 산책 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-71.webp |
+| 가전 | 공기청정기 | https://dldygks14-code.github.io/jd-design/assets/portfolio-wall/wall-72.webp |
+
+기존 대표 9종 이미지(OG·SNS 공유용 유지):
 
 | 카테고리 | 작업물 | 이미지 |
 | --- | --- | --- |
