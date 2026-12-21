@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>preview-render</title>
+<style>
+html,body{margin:0;padding:0;background:#ffffff;overflow:hidden}
+iframe{display:block;border:0;position:absolute;left:0;top:0}
+</style>
+</head>
+<body>
+<iframe id="f" allow="autoplay; fullscreen" scrolling="yes"></iframe>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var w = parseInt(p.get('w') || '1440', 10);
+  var h = parseInt(p.get('h') || '900', 10);
+  var f = document.getElementById('f');
+  f.style.width = w + 'px';
+  f.style.height = h + 'px';
+  f.src = 'https://dldygks14-code.github.io/jd-design/?preview=' + Date.now();
+  f.addEventListener('load', function () {
+    var tries = 0;
+    function apply() {
+      try {
+        var d = f.contentDocument, win = f.contentWindow;
+        if (!d || !d.body) { if (tries++ < 20) setTimeout(apply, 150); return; }
+        // 캡처용으로 스크롤바만 숨김 (레이아웃 규칙은 그대로)
+        var st = d.createElement('style');
+        st.textContent = 'html{scrollbar-width:none!important}::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}';
+        d.head.appendChild(st);
+        var hash = p.get('hash');
+        var y = parseInt(p.get('y') || '0', 10);
+        var sel = p.get('sel');
+        var q = p.get('q');
+        var click = p.get('click');
+        var click2 = p.get('click2');
+        if (q) {
+          var inp = d.getElementById('promptSearch');
+          if (inp) { inp.value = q; inp.dispatchEvent(new Event('input', { bubbles: true })); }
+        }
+        if (click) { var c = d.querySelector(click); if (c) c.click(); }
+        if (hash) { var el = d.getElementById(hash); if (el) el.scrollIntoView(); }
+        if (sel) { var s = d.querySelector(sel); if (s) s.scrollIntoView(); }
+        if (y) { win.scrollTo(0, y); }
+        if (click2) { var c2 = d.querySelector(click2); if (c2) c2.click(); }
+      } catch (e) {
+        document.title = 'ERR ' + e.message;
+      }
+    }
+    setTimeout(apply, 700);
+  });
+})();
+</script>
+</body>
+</html>
