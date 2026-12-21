@@ -45,6 +45,8 @@
     --accent-dark:#173fae;
     --talk:#03c75a;
     --talk-ink:#ffffff;
+    --kakao:#fee500;
+    --kakao-ink:#191919;
     --green:#0f8a5f;
     --radius:18px;
     --shadow:0 1px 2px rgba(15,23,42,.04), 0 12px 32px -12px rgba(15,23,42,.14);
@@ -81,18 +83,24 @@
   .brand-mark{width:34px; height:34px; border-radius:9px; background:var(--ink); color:#fff; display:grid; place-items:center; font-size:.82rem; font-weight:800; letter-spacing:0}
   .nav{display:flex; gap:26px; margin-left:auto; font-size:.94rem; color:var(--ink-soft); font-weight:600}
   .nav a:hover{color:var(--accent)}
+  .header-ctas{display:flex; align-items:center; gap:8px}
   .header-cta{
     margin-left:6px; background:var(--ink); color:#fff; font-weight:700; font-size:.9rem;
     padding:10px 18px; border-radius:999px; white-space:nowrap;
   }
   .header-cta:hover{background:#1e293b}
-  @media (max-width:900px){ .nav{display:none} .header-cta{margin-left:auto} }
+  .header-cta.kakao{background:var(--kakao); color:var(--kakao-ink); margin-left:0}
+  .header-cta.kakao:hover{background:#f5dc00}
+  @media (max-width:900px){ .nav{display:none} .header-ctas{margin-left:auto} }
+  @media (max-width:520px){ .header-cta{padding:8px 12px; font-size:.8rem} }
 
   /* ---------- buttons ---------- */
   .btn{display:inline-flex; align-items:center; justify-content:center; gap:9px; font-weight:800; font-size:1rem; padding:16px 26px; border-radius:14px; border:1px solid transparent; transition:transform .15s ease, box-shadow .2s ease, background .2s ease}
   .btn:hover{transform:translateY(-1px)}
   .btn-talk{background:var(--talk); color:var(--talk-ink); box-shadow:0 10px 24px -12px rgba(3,120,60,.45)}
   .btn-talk:hover{background:#02b351}
+  .btn-kakao{background:var(--kakao); color:var(--kakao-ink); box-shadow:0 10px 24px -12px rgba(150,120,0,.45)}
+  .btn-kakao:hover{background:#f5dc00}
   .btn-dark{background:var(--ink); color:#fff}
   .btn-dark:hover{background:#1e293b}
   .btn-ghost{background:#fff; color:var(--ink); border-color:#cbd5e1}
@@ -299,7 +307,10 @@
       <a href="#reviews">후기</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="header-cta" href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener">톡톡 상담</a>
+    <div class="header-ctas">
+      <a class="header-cta" href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener">톡톡 상담</a>
+      <a class="header-cta kakao" href="http://pf.kakao.com/_xoxhBQxj/chat" target="_blank" rel="noopener">카톡 상담</a>
+    </div>
   </div>
 </header>
 
@@ -319,6 +330,10 @@
           <a class="btn btn-talk" href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Z"/></svg>
             네이버 톡톡으로 무료 상담
+          </a>
+          <a class="btn btn-kakao" href="http://pf.kakao.com/_xoxhBQxj/chat" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.81 1.86 5.28 4.66 6.72-.2.72-.72 2.6-.83 3.01-.14.5.18.49.38.36.15-.1 2.45-1.63 3.44-2.29.76.11 1.55.2 2.35.2 5.52 0 10-3.58 10-8s-4.48-8-10-8Z"/></svg>
+            카카오톡 1:1 상담
           </a>
           <a class="btn btn-dark" href="#portfolio">작업물 먼저 보기</a>
         </div>
@@ -423,6 +438,7 @@
       <div class="works-cta">
         <a class="btn btn-dark" href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener">스마트스토어에서 전체 포트폴리오 보기</a>
         <a class="btn btn-talk" href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener">내 제품은 어떻게 나올까? 톡톡 상담</a>
+        <a class="btn btn-kakao" href="http://pf.kakao.com/_xoxhBQxj/chat" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
       </div>
       <p class="works-note">※ 각 이미지는 실제 제작한 상세페이지의 상단부를 잘라 보여 드립니다. 전체 페이지와 구매평 124건은 스마트스토어에서 확인하실 수 있습니다.</p>
     </div>
@@ -538,7 +554,7 @@
         <p>무료 상담으로 제품과 목표를 확인한 뒤, 범위와 일정, 견적을 함께 정합니다.</p>
       </div>
       <div class="steps">
-        <article class="step"><span class="n" aria-hidden="true">1</span><h3>무료 상담</h3><p>네이버 톡톡으로 제품과 판매 목표를 알려 주세요.</p></article>
+        <article class="step"><span class="n" aria-hidden="true">1</span><h3>무료 상담</h3><p>네이버 톡톡 또는 카카오톡 1:1 채팅으로 제품과 판매 목표를 알려 주세요.</p></article>
         <article class="step"><span class="n" aria-hidden="true">2</span><h3>기획</h3><p>제품 분석과 구매 흐름 설계. 상세페이지 구성안을 잡습니다.</p></article>
         <article class="step"><span class="n" aria-hidden="true">3</span><h3>촬영</h3><p>제품에 맞는 톤으로 직접 촬영해 이미지를 확보합니다.</p></article>
         <article class="step"><span class="n" aria-hidden="true">4</span><h3>디자인</h3><p>기획안에 맞춰 상세페이지·숏폼을 제작하고 확인받습니다.</p></article>
@@ -582,6 +598,7 @@
             <li>AI 상세페이지 필수 프롬프트 제공</li>
           </ul>
           <a class="btn btn-talk btn-sm" href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener">톡톡으로 견적 문의</a>
+          <a class="btn btn-kakao btn-sm" style="margin-top:10px" href="http://pf.kakao.com/_xoxhBQxj/chat" target="_blank" rel="noopener">카카오톡으로 견적 문의</a>
         </article>
       </div>
 
@@ -682,7 +699,12 @@
 
         <details>
           <summary><span class="q">Q</span><span>상담은 어떻게 신청하나요?</span><span class="ic" aria-hidden="true"></span></summary>
-          <div class="a"><p>네이버 <a href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener"><strong>스마트스토어 톡톡</strong></a>으로 문의하시면 됩니다. 제품 링크나 사진을 함께 보내 주시면 상담이 빠릅니다. 상담은 무료입니다.</p></div>
+          <div class="a"><p>네이버 <a href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener"><strong>스마트스토어 톡톡</strong></a> 또는 <a href="http://pf.kakao.com/_xoxhBQxj/chat" target="_blank" rel="noopener"><strong>카카오톡 채널 1:1 채팅</strong></a>으로 문의하시면 됩니다. 제품 링크나 사진을 함께 보내 주시면 상담이 빠릅니다. 상담은 무료입니다.</p></div>
+        </details>
+
+        <details>
+          <summary><span class="q">Q</span><span>카카오톡으로도 상담할 수 있나요?</span><span class="ic" aria-hidden="true"></span></summary>
+          <div class="a"><p>네. 카카오톡 채널 <strong>JD컴퍼니</strong>를 추가하시면 <a href="http://pf.kakao.com/_xoxhBQxj/chat" target="_blank" rel="noopener"><strong>1:1 채팅</strong></a>으로 바로 상담할 수 있습니다. 채팅방 아래 메뉴에서 가격·패키지, 포트폴리오, 무료 자료 12종, 작업 기간·진행 절차를 바로 확인하실 수 있습니다.</p></div>
         </details>
       </div>
     </div>
@@ -693,10 +715,11 @@
       <div class="cta">
         <div>
           <h2 id="cta-title">제품 사진 몇 장이면 상담이 시작됩니다</h2>
-          <p>네이버 톡톡으로 제품과 판매 목표를 알려 주세요. 범위와 일정, 견적까지 무료로 안내해 드립니다.</p>
+          <p>네이버 톡톡 또는 카카오톡 1:1 채팅으로 제품과 판매 목표를 알려 주세요. 범위와 일정, 견적까지 무료로 안내해 드립니다.</p>
         </div>
         <div class="btns">
           <a class="btn btn-talk" href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener">네이버 톡톡으로 무료 상담</a>
+          <a class="btn btn-kakao" href="http://pf.kakao.com/_xoxhBQxj/chat" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
           <a class="btn btn-ghost" href="https://perfect-doll-9da.notion.site/JD-435672b9ad2f81baaab5cb9a1139c6b9" target="_blank" rel="noopener">무료 가이드 받기 (AI 프롬프트·체크리스트)</a>
         </div>
       </div>
@@ -718,6 +741,7 @@
         <a href="#pricing">가격</a>
         <a href="#faq">FAQ</a>
         <a href="https://smartstore.naver.com/youandmeliving/products/7532409156?nt_source=website&nt_medium=github_pages" target="_blank" rel="noopener">스마트스토어 · 톡톡 상담</a>
+        <a href="http://pf.kakao.com/_xoxhBQxj/chat" target="_blank" rel="noopener">카카오톡 1:1 상담</a>
         <a href="https://perfect-doll-9da.notion.site/JD-435672b9ad2f81baaab5cb9a1139c6b9" target="_blank" rel="noopener">무료 가이드(노션)</a>
         <a href="https://sss-doctor.tistory.com" target="_blank" rel="noopener">블로그</a>
       </nav>
@@ -727,7 +751,7 @@
       <div><b>상호</b> 징검다리컴퍼니 (개인사업자)</div>
       <div><b>대표</b> 이요한</div>
       <div><b>사업장 소재지</b> 서울특별시 노원구</div>
-      <div><b>문의</b> 네이버 스마트스토어 톡톡</div>
+      <div><b>문의</b> 네이버 스마트스토어 톡톡 · 카카오톡 1:1 채팅</div>
     </div>
 
     <p class="copy">© <span id="year">2026</span> JD전문디자인 (징검다리컴퍼니). 제작 실적·평점·리뷰 수치는 네이버 스마트스토어 스토어 정보 기준입니다.</p>
@@ -763,7 +787,9 @@
         "https://dldygks14-code.github.io/jd-design/assets/portfolio-beauty-dryer.jpg"
       ],
       "sameAs": [
-        "https://smartstore.naver.com/youandmeliving/products/7532409156"
+        "https://smartstore.naver.com/youandmeliving/products/7532409156",
+        "http://pf.kakao.com/_xoxhBQxj",
+        "http://pf.kakao.com/_xoxhBQxj/chat"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -899,7 +925,15 @@
           "name": "상담은 어떻게 신청하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네이버 스마트스토어 톡톡(https://smartstore.naver.com/youandmeliving/products/7532409156)으로 문의하시면 됩니다. 제품 링크나 사진을 함께 보내 주시면 상담이 빠릅니다. 상담은 무료입니다."
+            "text": "네이버 스마트스토어 톡톡(https://smartstore.naver.com/youandmeliving/products/7532409156) 또는 카카오톡 채널 1:1 채팅(http://pf.kakao.com/_xoxhBQxj/chat)으로 문의하시면 됩니다. 제품 링크나 사진을 함께 보내 주시면 상담이 빠릅니다. 상담은 무료입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "카카오톡으로도 상담할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 카카오톡 채널 JD컴퍼니를 추가하시면 1:1 채팅(http://pf.kakao.com/_xoxhBQxj/chat)으로 바로 상담할 수 있습니다. 채팅방 아래 메뉴에서 가격·패키지, 포트폴리오, 무료 자료 12종, 작업 기간·진행 절차를 바로 확인하실 수 있습니다."
           }
         }
       ]
