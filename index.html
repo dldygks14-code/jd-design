@@ -107,18 +107,18 @@ section,#faq{scroll-margin-top:72px}
 .arr{font-size:.9em;line-height:1}
 
 /* ---------- hero ---------- */
-.hero{padding-top:76px;background:var(--bg);overflow:clip}
+.hero{padding-top:56px;background:var(--bg);overflow:clip}
 .hero-inner{text-align:center;max-width:1160px}
 .kicker{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:-0.01em}
 .kicker-light{color:var(--accent-on-dark)}
 .hero-title{margin:18px auto 0;font-size:clamp(40px,6.2vw,76px);font-weight:700;line-height:1.12;letter-spacing:-0.04em;color:var(--ink)}
 .h1-line{display:block}
 .hero-title .hl{font-style:normal;color:var(--accent)}
-.hero-lead{margin:26px auto 0;max-width:46em;font-size:clamp(17px,1.6vw,21px);line-height:1.5;color:var(--muted);letter-spacing:-0.02em}
-.hero-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:34px}
-.hero-note{margin-top:14px;font-size:13px;color:var(--muted)}
+.hero-lead{margin:22px auto 0;max-width:46em;font-size:clamp(17px,1.6vw,21px);line-height:1.5;color:var(--muted);letter-spacing:-0.02em}
+.hero-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:28px}
+.hero-note{margin-top:12px;font-size:13px;color:var(--muted)}
 .hero-note strong{color:var(--ink-2);font-weight:600}
-.hero-stage-wrap{max-width:1328px;margin-top:54px}
+.hero-stage-wrap{max-width:1328px;margin-top:40px}
 .reel{position:relative;aspect-ratio:16/9;background:#0a0a0c;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px -38px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.05);transform-origin:50% 85%;will-change:transform}
 .reel-frame{position:absolute;inset:0}
 .reel-video{width:100%;height:100%;object-fit:cover;display:block;background:#0a0a0c}
@@ -682,7 +682,7 @@ body.lb-open{overflow:hidden}
         <div class="segment" id="promptTabs" role="tablist" aria-label="프롬프트 카테고리 필터"><button class="chip is-active" type="button" role="tab" data-pcat="all" aria-selected="true">전체<small>12</small></button><button class="chip" type="button" role="tab" data-pcat="copy" aria-selected="false">상세페이지 카피<small>3</small></button><button class="chip" type="button" role="tab" data-pcat="review" aria-selected="false">리뷰 분석<small>2</small></button><button class="chip" type="button" role="tab" data-pcat="reels" aria-selected="false">인스타/릴스 훅<small>2</small></button><button class="chip" type="button" role="tab" data-pcat="threads" aria-selected="false">스레드/숏폼<small>2</small></button><button class="chip" type="button" role="tab" data-pcat="claude" aria-selected="false">클로드 실전<small>3</small></button></div>
         <div class="search">
           <svg class="s-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <input type="search" id="promptSearch" placeholder="프롬프트 검색 — 예: 릴스 훅, 리뷰 분석, 첫 화면" aria-label="프롬프트 검색" autocomplete="off">
+          <input type="search" id="promptSearch" placeholder="프롬프트 검색 — 릴스 훅, 리뷰 분석" aria-label="프롬프트 검색" autocomplete="off">
           <button class="search-clear" id="promptSearchClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
         </div>
       </div>
