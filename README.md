@@ -1,8 +1,10 @@
-# JD컴퍼니 (JD전문디자인) — AI 원스톱 홈페이지 · 프롬프트 허브
+# JD컴퍼니 (JD전문디자인) — AI 원스톱 홈페이지 · 프롬프트 허브 (2.1)
 
 정적 파일로 구성된 원페이지 허브입니다. 서버·프레임워크 없이 어떤 정적 호스팅에도 그대로 올릴 수 있습니다.
 
 **라이브 주소: https://dldygks14-code.github.io/jd-design/** (GitHub Pages, `main` 브랜치 루트, HTTPS 강제 ON)
+
+**2.1 리뉴얼(2026-12-21)**: 애플급 타이포·모션·탈AI 디자인 전면 개편 — 퓨어 화이트/딥 블랙/서페이스 그레이 + 애플 블루 1색, 풀와이드 Hero 쇼릴 영상(실제 포트폴리오 9장 · 12초 무음 루프 · `assets/hero-showreel.mp4`), 스크롤 연동 Hero transform, 포트폴리오 마키, 화이트/그레이 프롬프트 아코디언, 카드 그림자 제거·헤어라인 중심. 재사용 디자인 기준은 `work/jd-homepage/design-rules.md`.
 
 ## 파일
 
@@ -10,6 +12,8 @@
 | --- | --- |
 | `index.html` | 홈페이지 본체 — Hero · 성공 데이터(#proof: 지표·실제 구매평·포트폴리오 9종 필터/라이트박스) · AI 원스톱 4단계 파이프라인(#services) · 프롬프트 복사함 12개(#prompts: 카테고리·검색·원클릭 복사·활용 팁) · 무료 자료 14종(#resources) · 인사이트(#insights) · 셀러 커뮤니티·FAQ(#community) · 무료 진단(#diagnose) · SEO 메타·OG·JSON-LD 4노드 |
 | `assets/portfolio-*.jpg` | 스마트스토어 상세페이지에서 발췌한 실제 제작 작업물 9장 (600×800, 3:4 상단 크롭) |
+| `assets/hero-showreel.mp4` | Hero 시네마틱 쇼릴 — 실제 포트폴리오 9장, 1600×900·30fps·12초 무음 루프, H.264 `yuv420p` `faststart`, 1.82MB (`make_showreel.py`로 재생성) |
+| `assets/hero-showreel-poster.jpg` | 쇼릴 포스터(1600×900) — 자동재생 전·`prefers-reduced-motion` 정적 프레임 |
 | `assets/og-image.jpg` | SNS 공유 대표 이미지 1200×630 |
 | `llms.txt` | AI 검색엔진용 구조화 요약 (llms.txt 규격) |
 | `robots.txt` | 크롤러 허용 정책 (Googlebot, Yeti, GPTBot, ClaudeBot, PerplexityBot 등) |
@@ -28,6 +32,8 @@ git add -A && git commit -m "변경 내용" && git push
 ```
 
 - 프롬프트 문구·포트폴리오 필터·인사이트 요약·FAQ는 `work/jd-homepage/build_homepage.py` 안에 있습니다. 화면과 JSON-LD `FAQPage`가 같은 `FAQ` 배열을 쓰므로 한쪽만 어긋나지 않습니다.
+- Hero 쇼릴은 `python3 work/jd-homepage/make_showreel.py`로 다시 만듭니다(실제 포트폴리오 9장만 사용, 텍스트·AI 합성 0건).
+- 디자인 기준(탈AI 7가지·컬러/타이포/모션/컴포넌트 토큰)은 `work/jd-homepage/design-rules.md`에 정리되어 있습니다.
 - 평점·리뷰 수(5.0 / 124건), 포트폴리오, 구매평 12건은 `work/jd-homepage-data.json`에서 읽어 옵니다. 값이 바뀌면 JSON을 갱신한 뒤 다시 빌드하세요.
 - 푸시 후 GitHub Pages 반영은 보통 30~60초 걸립니다.
 
