@@ -188,7 +188,7 @@
 14. 클로드(Claude) 명령어 100개 — 기획·카피·이미지·검수 (복붙용) — https://app.notion.com/p/43d672b9ad2f818689adf7e8d3efac75
 15. AI 비서 명령어 100개 — 실생활·업무·SNS·판매 (복붙용) — https://app.notion.com/p/15-AI-100-SNS-43e672b9ad2f81fb91ebcc383cd69a07
 16. 클로드(Claude) 3줄 공식 + 되묻기 프롬프트 + 3×3 실전 조합표 (템플릿 50개) — https://app.notion.com/p/16-Claude-3-3-3-50-43f672b9ad2f81b1884af10bc1706716
-17. 2027년 중소기업·소상공인 온라인 판로·마케팅 정부 지원금 자가진단 체크리스트 — https://perfect-doll-9da.notion.site/JD-435672b9ad2f81baaab5cb9a1139c6b9
+17. 2027년 중소기업·소상공인 온라인 판로·마케팅 정부 지원금 자가진단 체크리스트 — https://app.notion.com/p/17-2027-43f672b9ad2f81aeb52cf6ab72473281
 
 ## 인사이트 & 칼럼 (티스토리 최신 글)
 
