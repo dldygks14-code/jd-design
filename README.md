@@ -4,7 +4,7 @@
 
 **라이브 주소: https://dldygks14-code.github.io/jd-design/** (GitHub Pages, `main` 브랜치 루트, HTTPS 강제 ON)
 
-**2.2 메시지 리뉴얼(2026-12-23)**: JD Company = ‘징검다리 컴퍼니’ 브랜드 스토리와 B2B 핵심 메시지 — Hero “대표님은 좋은 제품만 만드세요. 온라인에서 파는 건 저희가 하겠습니다.”, 징검다리 컴퍼니 섹션(#bridge) 4카드, 하단 CTA “대표님 제품이 온라인에서 팔릴 자리, 함께 건너가 드리겠습니다.”, FAQ 2문항 추가, 무료 자료 17종.
+**2.2 메시지 리뉴얼(2026-12-23)**: JD Company = ‘징검다리 컴퍼니’ 브랜드 스토리와 B2B 핵심 메시지 — Hero “대표님은 좋은 제품만 만드세요. 온라인에서 파는 건 저희가 하겠습니다.”, 징검다리 컴퍼니 섹션(#bridge) 4카드, 하단 CTA “대표님 제품이 온라인에서 팔릴 자리, 함께 건너가 드리겠습니다.”, FAQ 2문항 추가, 무료 자료 20종.
 
 **2.1 리뉴얼(2026-12-21)**: 애플급 타이포·모션·탈AI 디자인 전면 개편 — 퓨어 화이트/딥 블랙/서페이스 그레이 + 애플 블루 1색, 풀와이드 Hero 쇼릴 영상(실제 포트폴리오 15장 · 15초 무음 루프 · `assets/hero-showreel.mp4`), 스크롤 연동 Hero transform, **애플급 3줄 무한 모션 포트폴리오 월(72종 · 전체 보기 그리드 · 원본 라이트박스)**, 화이트/그레이 프롬프트 아코디언, 카드 그림자 제거·헤어라인 중심. 재사용 디자인 기준은 `work/jd-homepage/design-rules.md`.
 
@@ -12,16 +12,20 @@
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 홈페이지 본체 — Hero(메인 카피·1:1 무료 상담·진단 · 실제 포트폴리오·결과 보기) · 징검다리 컴퍼니(#bridge: 정체성 + 4가지 변화) · 성공 데이터(#proof: 지표·실제 구매평·**포트폴리오 월 72종 + 전체 그리드 + 원본 라이트박스**) · AI 원스톱 4단계 파이프라인(#services) · 프롬프트 복사함 12개(#prompts: 카테고리·검색·원클릭 복사·활용 팁) · 무료 자료 17종(#resources) · 인사이트(#insights) · 셀러 커뮤니티·FAQ(#community) · 무료 진단(#diagnose) · SEO 메타·OG·JSON-LD 4노드 |
+| `index.html` | 홈페이지 본체 — Hero(메인 카피·1:1 무료 상담·진단 · 실제 포트폴리오·결과 보기) · 징검다리 컴퍼니(#bridge: 정체성 + 4가지 변화) · 성공 데이터(#proof: 지표·실제 구매평·**포트폴리오 월 72종 + 전체 그리드 + 원본 라이트박스**) · AI 원스톱 4단계 파이프라인(#services) · 프롬프트 복사함 12개(#prompts: 카테고리·검색·원클릭 복사·활용 팁) · 무료 자료 20종(#resources) · 인사이트(#insights) · 셀러 커뮤니티·FAQ(#community) · 무료 진단(#diagnose) · SEO 메타·OG·JSON-LD 4노드 |
 | `assets/portfolio-wall/wall-NN.webp` | 스마트스토어 상세페이지에서 수집한 실제 제작 포트폴리오 72종 (640×853, 3:4 상단 크롭 WebP, 장당 약 41KB) — 모션 월 타일·그리드용 |
 | `assets/portfolio-wall/full-NN.webp` | 같은 72종의 상세페이지 전체 원본 (848px 폭 WebP, 장당 약 75KB) — 라이트박스에서 스크롤해 전체 보기 |
 | `assets/portfolio-*.jpg` | 기존 대표 9종 (600×800, 3:4 상단 크롭) — 삭제하지 않고 OG·JSON-LD·llms.txt 대표 이미지로 유지 |
 | `assets/hero-showreel.mp4` | Hero 시네마틱 쇼릴 — 실제 포트폴리오 15장, 1600×900·30fps·15초 무음 루프, H.264 `yuv420p` `faststart`, 2.27MB (`make_showreel.py`로 재생성) |
 | `assets/hero-showreel-poster.jpg` | 쇼릴 포스터(1600×900) — 자동재생 전·`prefers-reduced-motion` 정적 프레임 |
 | `assets/og-image.jpg` | SNS 공유 대표 이미지 1200×630 |
+| `ai-detail-page.html` | 실전 가이드 01 — AI 상세페이지 제작 (SEO/GEO 랜딩, Service·FAQPage·BreadcrumbList JSON-LD) |
+| `smartstore-detail-page.html` | 실전 가이드 02 — 스마트스토어·쿠팡 상세페이지 제작 (전환 구조·검색 노출) |
+| `brand-onestop.html` | 실전 가이드 03 — 중소기업·1인 브랜드 온라인 판로 원스톱 (발견·신뢰·전환, 3개월 로드맵) |
+| `assets/guide.css` | 가이드 3종 공용 스타일 (index.html과 같은 색·타이포 토큰) |
 | `llms.txt` | AI 검색엔진용 구조화 요약 (llms.txt 규격) |
 | `robots.txt` | 크롤러 허용 정책 (Googlebot, Yeti, GPTBot, ClaudeBot, PerplexityBot 등) |
-| `sitemap.xml` | 사이트맵 (루트·llms.txt·og-image·soleus-pad 3개 URL) |
+| `sitemap.xml` | 사이트맵 (루트·가이드 3종·llms.txt·og-image·soleus-pad 3개 URL) |
 | `soleus-pad/` | 세코멘스 종아리 깔창패드 별도 서브페이지 (이 작업에서 내용 변경 없음) |
 
 ## 생성·수정 방법
